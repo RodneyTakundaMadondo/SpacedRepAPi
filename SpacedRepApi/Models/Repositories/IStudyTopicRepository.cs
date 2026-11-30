@@ -4,6 +4,8 @@ namespace SpacedRepApi.Models.Repositories
 {
     public interface IStudyTopicRepository
     {
-        Task<StudyTopic> CreateTopic(StudyTopic topic);
+        Task<StudyTopic> CreateTopicAsync(StudyTopic topic);
+        Task<StudyTopic?> GetStudyTopicByIdAsync(int id);
+        Task<IEnumerable<StudyTopic>> GetAllStudyTopics();
     }
 }

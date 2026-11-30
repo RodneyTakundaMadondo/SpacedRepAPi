@@ -16,6 +16,8 @@ builder.Services.AddDbContext<ApplicationDbContext>(options =>
 {
     options.UseSqlServer(builder.Configuration.GetConnectionString("SpacedRepApiConnectionString"));
 });
+
+
 builder.Services.AddScoped<IStudyTopicRepository, StudyTopicRepository>();
 
 var app = builder.Build();

@@ -105,6 +105,10 @@ namespace SpacedRepApi.Migrations
                     b.Property<string>("OwnerId")
                         .HasColumnType("nvarchar(max)");
 
+                    b.Property<string>("Title")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
                     b.HasKey("StudyTopicId");
 
                     b.ToTable("StudyTopics");
